@@ -2,7 +2,7 @@ trigger:
 - main
 
 pool:
-  name: SHARIQ-HASAN786
+  name: Default
 
 variables:
   buildConfiguration: 'Release'
@@ -53,7 +53,7 @@ stages:
 
     - task: AzureWebApp@1
       inputs:
-        azureSubscription: 'EmployeeManagementConnection'
+        azureSubscription: 'EmployeeMangementConnection'
         appType: 'webApp'
         appName: 'InnamaWebApp'
         package: '$(System.ArtifactsDirectory)/drop'
